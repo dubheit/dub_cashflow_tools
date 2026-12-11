@@ -36,7 +36,7 @@ Integrates with Odoo's native accounting and banking features.
     "demo": [
         "data/treasury_demo.xml",
     ],
-    "installable": True,
+    "installable": False,
     "application": False,
     "auto_install": False,
 }

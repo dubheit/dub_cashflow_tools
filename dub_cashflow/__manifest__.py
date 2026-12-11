@@ -2,7 +2,7 @@
 
 {
     "name": "DUB Cashflow",
-    "version": "19.0.2.0.1",
+    "version": "20.0.2.0.1",
     "category": "Accounting",
     "summary": "Manage predictive cash flows",
     "description": """
@@ -20,7 +20,7 @@ Features:
         "account"
     ],
     "data": [
-        "security/ir.model.access.csv",
+        "security/ir.access.csv",
         "views/cashflow_config_views.xml",
         "views/cashflow_entry_views.xml",
         "views/cashflow_entry_match_views.xml",

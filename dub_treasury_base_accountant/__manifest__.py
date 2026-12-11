@@ -24,7 +24,7 @@ shows up under the correct top-level entry regardless of the Odoo edition.
     "data": [
         "views/treasury_menu_accountant.xml",
     ],
-    "installable": True,
+    "installable": False,
     "application": False,
     "auto_install": True,
 }
