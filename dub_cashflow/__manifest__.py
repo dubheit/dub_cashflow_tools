@@ -1,8 +1,7 @@
-# -*- coding: utf-8 -*-
 
 {
     "name": "DUB Cashflow",
-    "version": "20.0.2.0.1",
+    "version": "20.0.2.0.2",
     "category": "Accounting",
     "summary": "Manage predictive cash flows",
     "description": """

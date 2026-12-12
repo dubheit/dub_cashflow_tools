@@ -34,7 +34,7 @@ if operation in ('create', 'write', 'post'):
 
             if recurring_entry:
                 # Get matching behavior from settings
-                matching_behavior = env['ir.config_parameter'].sudo().get_param(
+                matching_behavior = env['ir.config_parameter'].sudo().get_str(
                     'dub_cashflow.matching_behavior', 'delete'
                 )
                 if matching_behavior == 'delete':
